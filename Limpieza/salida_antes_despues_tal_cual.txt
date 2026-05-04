@@ -1,0 +1,150 @@
+
+Carga inicial
+-------------
+Clientes shape: (60, 11)
+   id_cliente        nombre edad  ... puntaje    telefono        comentarios
+0           1     Ana Perez   23  ...    88.0  3001234567      cliente nuevo
+1           2    Luis Gomez   35  ...    91.0  3012345678   compra frecuente
+2           3   Camila Ruiz   29  ...    95.0  3023456789     email invalido
+3           4     Juan Diaz  NaN  ...    84.0  3034567890     fecha invalida
+4           5  Sofia Torres   42  ...    89.0  3045678901  espacio en ciudad
+
+[5 rows x 11 columns]
+
+Eliminar filas con nulos � ANTES (shape: (60, 11))
+--------------------------------------------------
+   id_cliente        nombre edad  ... puntaje    telefono        comentarios
+0           1     Ana Perez   23  ...    88.0  3001234567      cliente nuevo
+1           2    Luis Gomez   35  ...    91.0  3012345678   compra frecuente
+2           3   Camila Ruiz   29  ...    95.0  3023456789     email invalido
+3           4     Juan Diaz  NaN  ...    84.0  3034567890     fecha invalida
+4           5  Sofia Torres   42  ...    89.0  3045678901  espacio en ciudad
+
+[5 rows x 11 columns]
+
+Eliminar filas con nulos � DESPU�S (shape: (56, 11))
+----------------------------------------------------
+   id_cliente        nombre edad  ... puntaje    telefono         comentarios
+0           1     Ana Perez   23  ...    88.0  3001234567       cliente nuevo
+1           2    Luis Gomez   35  ...    91.0  3012345678    compra frecuente
+2           3   Camila Ruiz   29  ...    95.0  3023456789      email invalido
+4           5  Sofia Torres   42  ...    89.0  3045678901   espacio en ciudad
+5           6    Mateo Rios   18  ...    77.0  3056789012  activo como numero
+
+[5 rows x 11 columns]
+
+Reemplazar edad nula por 0 � ANTES (shape: (56, 11))
+----------------------------------------------------
+  edad
+0   23
+1   35
+2   29
+4   42
+5   18
+
+Reemplazar edad nula por 0 � DESPU�S (shape: (56, 11))
+------------------------------------------------------
+  edad
+0   23
+1   35
+2   29
+4   42
+5   18
+
+Eliminar duplicados � ANTES (shape: (56, 11))
+---------------------------------------------
+   id_cliente        nombre edad  ... puntaje    telefono         comentarios
+0           1     Ana Perez   23  ...    88.0  3001234567       cliente nuevo
+1           2    Luis Gomez   35  ...    91.0  3012345678    compra frecuente
+2           3   Camila Ruiz   29  ...    95.0  3023456789      email invalido
+4           5  Sofia Torres   42  ...    89.0  3045678901   espacio en ciudad
+5           6    Mateo Rios   18  ...    77.0  3056789012  activo como numero
+
+[5 rows x 11 columns]
+
+Eliminar duplicados � DESPU�S (shape: (56, 11))
+-----------------------------------------------
+   id_cliente        nombre edad  ... puntaje    telefono         comentarios
+0           1     Ana Perez   23  ...    88.0  3001234567       cliente nuevo
+1           2    Luis Gomez   35  ...    91.0  3012345678    compra frecuente
+2           3   Camila Ruiz   29  ...    95.0  3023456789      email invalido
+4           5  Sofia Torres   42  ...    89.0  3045678901   espacio en ciudad
+5           6    Mateo Rios   18  ...    77.0  3056789012  activo como numero
+
+[5 rows x 11 columns]
+
+Convertir a num�rico (edad, salario) � ANTES (shape: (56, 11))
+--------------------------------------------------------------
+  edad  salario
+0   23  2500000
+1   35  3200000
+2   29  2800000
+4   42  4500000
+5   18  1200000
+
+Convertir a num�rico (edad, salario) � DESPU�S (shape: (56, 11))
+----------------------------------------------------------------
+   edad    salario
+0  23.0  2500000.0
+1  35.0  3200000.0
+2  29.0  2800000.0
+4  42.0  4500000.0
+5  18.0  1200000.0
+
+Limpiar texto (ciudad, activo) � ANTES (shape: (56, 11))
+--------------------------------------------------------
+     ciudad activo
+0    Bogota     Si
+1  Medellin     No
+2      Cali     si
+4   bogota      SI
+5  Medellin      1
+
+Limpiar texto (ciudad, activo) � DESPU�S (shape: (56, 11))
+----------------------------------------------------------
+     ciudad activo
+0    Bogota     SI
+1  Medellin     NO
+2      Cali     SI
+4    Bogota     SI
+5  Medellin      1
+
+Convertir fecha_registro a datetime � ANTES (shape: (56, 11))
+-------------------------------------------------------------
+  fecha_registro
+0     2026-01-15
+1     15/02/2026
+2     2026/03/10
+4     2026-01-20
+5     2026-01-25
+
+Convertir fecha_registro a datetime � DESPU�S (shape: (56, 11))
+---------------------------------------------------------------
+  fecha_registro
+0     2026-01-15
+1            NaT
+2            NaT
+4     2026-01-20
+5     2026-01-25
+
+Convertir fecha_venta a datetime � ANTES (shape: (68, 10))
+----------------------------------------------------------
+  fecha_venta
+0  2026-04-01
+1  2026-04-01
+2  2026-04-02
+3  2026-04-02
+4  2026-04-03
+
+Convertir fecha_venta a datetime � DESPU�S (shape: (68, 10))
+------------------------------------------------------------
+  fecha_venta
+0  2026-01-04
+1  2026-01-04
+2  2026-02-04
+3  2026-02-04
+4  2026-03-04
+
+[STDERR]
+c:\Users\wural\OneDrive\Escritorio\Taller_Momento_II\taller_momentoII\Limpieza\limpieza.py:61: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  clientes_dates["fecha_registro"] = pd.to_datetime(clientes_dates["fecha_registro"], dayfirst=True, errors='coerce')

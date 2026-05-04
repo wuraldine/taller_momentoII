@@ -1,0 +1,128 @@
+
+1. �Qu� categor�a genera m�s ingresos?
+categoria
+Tecnologia    13411000
+Hogar          3575000
+Papeleria       731000
+Accesorios      484000
+Name: total, dtype: int64
+RESPUESTA: Tecnologia
+
+2. �Qu� canal vende m�s?
+canal
+Online    13712000
+Tienda     4489000
+Name: total, dtype: int64
+RESPUESTA: Online
+
+3. �Clientes con mayor salario compran m�s?
+salario
+-1500000      68000
+ 0           220000
+ 1200000     135000
+ 1300000      50000
+ 1900000      21000
+ 2000000     104000
+ 2100000      22000
+ 2300000    1090000
+ 2400000      48000
+ 2500000     186000
+ 2600000     275000
+ 2700000     470000
+ 2750000     980000
+ 2800000     899000
+ 2850000      26000
+ 2900000    2640000
+ 2950000      90000
+ 3000000    1096000
+ 3050000     450000
+ 3100000     191000
+ 3200000     867000
+ 3400000     830000
+ 3500000     230000
+ 3550000     260000
+ 3600000    1150000
+ 3700000     290000
+ 3800000      68000
+ 3900000     504000
+ 4000000     110000
+ 4100000     592000
+ 4400000     160000
+ 4500000     296000
+ 4600000     480000
+ 4700000    1350000
+ 5000000    1278000
+ 5200000      85000
+ 5300000     175000
+ 5800000      70000
+ 6700000     345000
+Name: total, dtype: int64
+Promedio compras salario alto: 291,594
+Promedio compras salario bajo: 277,188
+RESPUESTA: Si
+
+4. �Qu� m�todo de pago es m�s usado?
+metodo_pago
+Efectivo         28
+Tarjeta          23
+Transferencia    13
+Name: count, dtype: int64
+RESPUESTA: Efectivo
+
+5. �Top 5 clientes con m�s compras?
+nombre
+Paula Arias    3
+Fabiana AD     2
+Camila Ruiz    2
+Gloria E       2
+Ximena V       2
+Name: id_cliente, dtype: int64
+   id_venta  id_cliente  ...    telefono             comentarios
+0      V001           1  ...  3001234567           cliente nuevo
+1      V002           2  ...  3012345678        compra frecuente
+2      V003           3  ...  3023456789          email invalido
+3      V005           5  ...  3045678901       espacio en ciudad
+4      V006           6  ...  3056789012      activo como numero
+6      V009           9  ...  3078901234            salario cero
+7      V010          10  ...  3089012345  puntaje fuera de rango
+8      V011          11  ...  3090123456  formato fecha distinto
+11     V014          14  ...  3123456789                      ok
+12     V016          16  ...  3145678901                      ok
+14     V018          18  ...  3167890123                      ok
+15     V019          19  ...  3178901234                      ok
+17     V021          21  ...  3112345678      registro duplicado
+21     V025          25  ...  3223456789                      ok
+23     V027          27  ...  3245678901                      ok
+24     V028          28  ...  3256789012                      ok
+27     V031          31  ...  3289012345                      ok
+30     V034          34  ...  3312345678                      ok
+31     V035          35  ...  3323456789                      ok
+32     V036          36  ...  3334567890                      ok
+33     V037          37  ...  3345678901                      ok
+34     V038          38  ...  3356789012                      ok
+36     V040          40  ...  3378901234                      ok
+37     V041          41  ...  3389012345           edad negativa
+41     V046          46  ...      abc123       telefono invalido
+42     V047          47  ...  3434567890                      ok
+43     V048          48  ...  3445678901                      ok
+44     V049          49  ...  3456789012                      ok
+45     V050          50  ...  3467890123                      ok
+47     V052          52  ...  3489012345                      ok
+48     V053          53  ...  3490123456                      ok
+50     V055          55  ...  3512345678                      ok
+52     V057          57  ...  3534567890                      ok
+53     V058          58  ...  3545678901                      ok
+56     V061           3  ...  3023456789          email invalido
+57     V062          10  ...  3089012345  puntaje fuera de rango
+60     V065          47  ...  3434567890                      ok
+61     V066          52  ...  3489012345                      ok
+62     V067          58  ...  3545678901                      ok
+
+[39 rows x 20 columns]
+  id_venta  id_cliente fecha_venta
+0     V001           1  2026-04-01
+1     V002           2  2026-04-01
+2     V003           3  2026-04-02
+3     V005           5  2026-04-03
+4     V006           6  2026-04-03
+(128, 20)
